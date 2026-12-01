@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-27T22:26:24.105180-05:00",
+  "generated_at": "2026-12-01T05:04:39.577017-05:00",
   "bots": {
     "15M_OPT": {
       "7d": {
@@ -52,45 +52,45 @@
     "15M_STK": {
       "7d": {
         "window_days": 7,
-        "entries_found": 3,
-        "total_trades": 2,
+        "entries_found": 2,
+        "total_trades": 1,
         "total_winners": 0,
-        "total_losers": 2,
+        "total_losers": 1,
         "win_rate": 0.0,
-        "avg_pnl_per_day": -2.36,
+        "avg_pnl_per_day": -0.83,
         "avg_win": 0.0,
         "avg_loss": 0.0,
-        "total_pnl": -7.08,
-        "sharpe": -0.85,
-        "max_drawdown": -7.08,
+        "total_pnl": -1.66,
+        "sharpe": -0.71,
+        "max_drawdown": -1.66,
         "trend": "FLAT"
       },
       "30d": {
         "window_days": 30,
-        "entries_found": 14,
-        "total_trades": 63,
-        "total_winners": 21,
-        "total_losers": 42,
-        "win_rate": 33.33,
-        "avg_pnl_per_day": -9.79,
+        "entries_found": 11,
+        "total_trades": 52,
+        "total_winners": 20,
+        "total_losers": 32,
+        "win_rate": 38.46,
+        "avg_pnl_per_day": -1.97,
         "avg_win": 0.0,
         "avg_loss": 0.0,
-        "total_pnl": -137.05,
-        "sharpe": -0.24,
-        "max_drawdown": -137.05,
-        "trend": "FLAT"
+        "total_pnl": -21.62,
+        "sharpe": -0.05,
+        "max_drawdown": -114.47,
+        "trend": "DEGRADING"
       },
       "90d": {
         "window_days": 90,
-        "entries_found": 30,
-        "total_trades": 117,
+        "entries_found": 29,
+        "total_trades": 116,
         "total_winners": 46,
-        "total_losers": 71,
-        "win_rate": 39.32,
-        "avg_pnl_per_day": -1.5,
+        "total_losers": 70,
+        "win_rate": 39.66,
+        "avg_pnl_per_day": -1.4,
         "avg_win": 0.0,
         "avg_loss": 0.0,
-        "total_pnl": -45.0,
+        "total_pnl": -40.62,
         "sharpe": -0.04,
         "max_drawdown": -192.92,
         "trend": "DEGRADING"
@@ -104,7 +104,7 @@
         {
           "flag": "FILTERS_ADDING_VALUE",
           "severity": "INFO",
-          "detail": "Bot P&L $-7.08 > Shadow P&L $-97104.0 over 7 days"
+          "detail": "Bot P&L $-1.66 > Shadow P&L $-64736.0 over 7 days"
         }
       ]
     },

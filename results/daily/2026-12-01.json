@@ -1,0 +1,40 @@
+{
+  "date": "2026-12-01",
+  "generated_at": "2026-12-01T05:04:22.669978-05:00",
+  "account": {
+    "equity": "72148.05",
+    "cash": "69300.69",
+    "buying_power": "285175.37"
+  },
+  "summary": {
+    "total_realized_pnl": "0",
+    "total_unrealized_pnl": "0",
+    "total_pnl": "0",
+    "bots_active": []
+  },
+  "bots": {},
+  "reconciliation": {
+    "discrepancies_found": 10,
+    "fixes_applied": 9
+  },
+  "positions": [
+    {
+      "symbol": "KR",
+      "qty": "9",
+      "market_value": "606.42",
+      "unrealized_pl": "-2.43"
+    },
+    {
+      "symbol": "STZ",
+      "qty": "4",
+      "market_value": "557.44",
+      "unrealized_pl": "6.2"
+    },
+    {
+      "symbol": "WMT",
+      "qty": "13",
+      "market_value": "1683.5",
+      "unrealized_pl": "1.930006"
+    }
+  ]
+}
