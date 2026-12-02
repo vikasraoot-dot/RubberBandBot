@@ -1,23 +1,23 @@
 {
-  "market_condition": "RANGE",
+  "market_condition": "TRENDING_UP",
   "overrides": {
     "position_size_multiplier": 1.0,
-    "tp_r_multiple_adjustment": 0.0,
-    "breakeven_trigger_r_adjustment": 0.0
+    "tp_r_multiple_adjustment": 0.5,
+    "breakeven_trigger_r_adjustment": 0.5
   },
-  "reason": "No strong condition detected. ADX=nan, ATR ratio=1.11.",
+  "reason": "SPY $739.35 > SMA-20 $735.73, ADX 95.9 > 25, +DI 855.8 > -DI 32.5",
   "diagnostics": {
-    "spy_close": 732.92,
-    "sma_20": 737.14,
-    "adx": NaN,
-    "pdi": 851.1,
-    "mdi": 35.0,
-    "atr_5": 18.3,
-    "atr_20": 16.44,
-    "atr_ratio": 1.113,
-    "reversal_count_20": 5
+    "spy_close": 739.35,
+    "sma_20": 735.73,
+    "adx": 95.9,
+    "pdi": 855.8,
+    "mdi": 32.5,
+    "atr_5": 11.02,
+    "atr_20": 16.17,
+    "atr_ratio": 0.681,
+    "reversal_count_20": 4
   },
-  "updated_at": "2026-12-01T10:04:24.176993+00:00",
+  "updated_at": "2026-12-02T16:55:52.549409+00:00",
   "breadth": {
     "pct_above_sma100": 50.0,
     "above_count": 0,
@@ -25,6 +25,6 @@
     "total_universe": 202,
     "failed_count": 202,
     "regime": "CAUTIOUS",
-    "updated_at": "2026-12-01T10:04:38.564051+00:00"
+    "updated_at": "2026-12-02T16:56:05.662802+00:00"
   }
 }

@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-01T05:04:39.577017-05:00",
+  "generated_at": "2026-12-02T11:56:06.702429-05:00",
   "bots": {
     "15M_OPT": {
       "7d": {
@@ -52,16 +52,16 @@
     "15M_STK": {
       "7d": {
         "window_days": 7,
-        "entries_found": 2,
+        "entries_found": 1,
         "total_trades": 1,
         "total_winners": 0,
         "total_losers": 1,
         "win_rate": 0.0,
-        "avg_pnl_per_day": -0.83,
+        "avg_pnl_per_day": -1.66,
         "avg_win": 0.0,
         "avg_loss": 0.0,
         "total_pnl": -1.66,
-        "sharpe": -0.71,
+        "sharpe": 0.0,
         "max_drawdown": -1.66,
         "trend": "FLAT"
       },
@@ -104,7 +104,7 @@
         {
           "flag": "FILTERS_ADDING_VALUE",
           "severity": "INFO",
-          "detail": "Bot P&L $-1.66 > Shadow P&L $-64736.0 over 7 days"
+          "detail": "Bot P&L $-1.66 > Shadow P&L $-32368.0 over 7 days"
         }
       ]
     },
