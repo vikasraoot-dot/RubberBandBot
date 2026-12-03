@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02T11:56:06.702429-05:00",
+  "generated_at": "2026-12-03T16:04:55.453668-05:00",
   "bots": {
     "15M_OPT": {
       "7d": {
@@ -53,41 +53,41 @@
       "7d": {
         "window_days": 7,
         "entries_found": 1,
-        "total_trades": 1,
+        "total_trades": 0,
         "total_winners": 0,
-        "total_losers": 1,
+        "total_losers": 0,
         "win_rate": 0.0,
-        "avg_pnl_per_day": -1.66,
+        "avg_pnl_per_day": 0.0,
         "avg_win": 0.0,
         "avg_loss": 0.0,
-        "total_pnl": -1.66,
+        "total_pnl": 0.0,
         "sharpe": 0.0,
-        "max_drawdown": -1.66,
+        "max_drawdown": 0.0,
         "trend": "FLAT"
       },
       "30d": {
         "window_days": 30,
         "entries_found": 11,
-        "total_trades": 52,
-        "total_winners": 20,
-        "total_losers": 32,
-        "win_rate": 38.46,
-        "avg_pnl_per_day": -1.97,
+        "total_trades": 50,
+        "total_winners": 19,
+        "total_losers": 31,
+        "win_rate": 38.0,
+        "avg_pnl_per_day": -2.8,
         "avg_win": 0.0,
         "avg_loss": 0.0,
-        "total_pnl": -21.62,
-        "sharpe": -0.05,
+        "total_pnl": -30.8,
+        "sharpe": -0.07,
         "max_drawdown": -114.47,
         "trend": "DEGRADING"
       },
       "90d": {
         "window_days": 90,
-        "entries_found": 29,
+        "entries_found": 30,
         "total_trades": 116,
         "total_winners": 46,
         "total_losers": 70,
         "win_rate": 39.66,
-        "avg_pnl_per_day": -1.4,
+        "avg_pnl_per_day": -1.35,
         "avg_win": 0.0,
         "avg_loss": 0.0,
         "total_pnl": -40.62,
@@ -97,14 +97,9 @@
       },
       "flags": [
         {
-          "flag": "DEGRADED",
-          "severity": "WARNING",
-          "detail": "7-day win rate 0.0% < 35.0% threshold"
-        },
-        {
           "flag": "FILTERS_ADDING_VALUE",
           "severity": "INFO",
-          "detail": "Bot P&L $-1.66 > Shadow P&L $-32368.0 over 7 days"
+          "detail": "Bot P&L $0.0 > Shadow P&L $-32368.0 over 7 days"
         }
       ]
     },
