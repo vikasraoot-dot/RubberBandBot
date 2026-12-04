@@ -1,10 +1,10 @@
 {
-  "date": "2026-12-03",
-  "updated_at": "2026-12-03T11:12:09.240090-05:00",
+  "date": "2026-12-04",
+  "updated_at": "2026-12-04T03:56:49.734067-05:00",
   "account": {
-    "equity": 72101.2,
+    "equity": 72095.61,
     "last_equity": 72100.56,
-    "daily_pnl_pct": 0.0,
+    "daily_pnl_pct": -0.01,
     "account_paused": false
   },
   "bots": {
@@ -24,12 +24,12 @@
     },
     "15M_STK": {
       "bot_tag": "15M_STK",
-      "daily_pnl": 0.64,
+      "daily_pnl": 0.0,
       "status": "OK",
       "paused": false,
       "pause_reason": "",
       "profit_lock": {
-        "peak_pnl_today": 0.64,
+        "peak_pnl_today": 0.0,
         "lock_floor": 0.0,
         "lock_active": false,
         "lock_triggered": false,
