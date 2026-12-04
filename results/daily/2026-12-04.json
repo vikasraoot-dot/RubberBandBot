@@ -1,0 +1,34 @@
+{
+  "date": "2026-12-04",
+  "generated_at": "2026-12-04T05:44:46.608367-05:00",
+  "account": {
+    "equity": "72107.48",
+    "cash": "69500.1",
+    "buying_power": "285301.06"
+  },
+  "summary": {
+    "total_realized_pnl": "0",
+    "total_unrealized_pnl": "0",
+    "total_pnl": "0",
+    "bots_active": []
+  },
+  "bots": {},
+  "reconciliation": {
+    "discrepancies_found": 8,
+    "fixes_applied": 8
+  },
+  "positions": [
+    {
+      "symbol": "CMCSA",
+      "qty": "26",
+      "market_value": "654.68",
+      "unrealized_pl": "12.22"
+    },
+    {
+      "symbol": "PDD",
+      "qty": "23",
+      "market_value": "1952.7",
+      "unrealized_pl": "-5.29"
+    }
+  ]
+}
