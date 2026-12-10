@@ -5,19 +5,19 @@
     "tp_r_multiple_adjustment": 0.0,
     "breakeven_trigger_r_adjustment": 0.0
   },
-  "reason": "No strong condition detected. ADX=nan, ATR ratio=0.60.",
+  "reason": "No strong condition detected. ADX=95.7, ATR ratio=0.71.",
   "diagnostics": {
-    "spy_close": 724.36,
-    "sma_20": 731.96,
-    "adx": NaN,
-    "pdi": 930.8,
-    "mdi": 31.7,
-    "atr_5": 8.29,
-    "atr_20": 13.78,
-    "atr_ratio": 0.602,
+    "spy_close": 724.75,
+    "sma_20": 730.7,
+    "adx": 95.7,
+    "pdi": 864.3,
+    "mdi": 32.1,
+    "atr_5": 10.0,
+    "atr_20": 14.04,
+    "atr_ratio": 0.712,
     "reversal_count_20": 4
   },
-  "updated_at": "2026-12-09T05:59:32.257449+00:00",
+  "updated_at": "2026-12-10T09:53:22.404723+00:00",
   "breadth": {
     "pct_above_sma100": 50.0,
     "above_count": 0,
@@ -25,6 +25,6 @@
     "total_universe": 202,
     "failed_count": 202,
     "regime": "CAUTIOUS",
-    "updated_at": "2026-12-09T05:59:45.519086+00:00"
+    "updated_at": "2026-12-10T09:53:35.883224+00:00"
   }
 }
