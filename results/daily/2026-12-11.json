@@ -1,0 +1,40 @@
+{
+  "date": "2026-12-11",
+  "generated_at": "2026-12-11T06:01:25.286991-05:00",
+  "account": {
+    "equity": "71853.28",
+    "cash": "68636.24",
+    "buying_power": "283552.67"
+  },
+  "summary": {
+    "total_realized_pnl": "0",
+    "total_unrealized_pnl": "0",
+    "total_pnl": "0",
+    "bots_active": []
+  },
+  "bots": {},
+  "reconciliation": {
+    "discrepancies_found": 10,
+    "fixes_applied": 10
+  },
+  "positions": [
+    {
+      "symbol": "CRWD",
+      "qty": "8",
+      "market_value": "1904",
+      "unrealized_pl": "14.48"
+    },
+    {
+      "symbol": "TGT",
+      "qty": "4",
+      "market_value": "657.52",
+      "unrealized_pl": "-9"
+    },
+    {
+      "symbol": "ZTS",
+      "qty": "8",
+      "market_value": "655.52",
+      "unrealized_pl": "10.32"
+    }
+  ]
+}

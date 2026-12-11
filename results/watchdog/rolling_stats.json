@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T04:53:42.467656-05:00",
+  "generated_at": "2026-12-11T06:01:44.278232-05:00",
   "bots": {
     "15M_OPT": {
       "7d": {
@@ -52,7 +52,7 @@
     "15M_STK": {
       "7d": {
         "window_days": 7,
-        "entries_found": 2,
+        "entries_found": 1,
         "total_trades": 0,
         "total_winners": 0,
         "total_losers": 0,
@@ -67,16 +67,16 @@
       },
       "30d": {
         "window_days": 30,
-        "entries_found": 9,
-        "total_trades": 31,
-        "total_winners": 10,
-        "total_losers": 21,
-        "win_rate": 32.26,
-        "avg_pnl_per_day": -6.69,
+        "entries_found": 8,
+        "total_trades": 26,
+        "total_winners": 6,
+        "total_losers": 20,
+        "win_rate": 23.08,
+        "avg_pnl_per_day": -12.16,
         "avg_win": 0.0,
         "avg_loss": 0.0,
-        "total_pnl": -60.21,
-        "sharpe": -0.28,
+        "total_pnl": -97.27,
+        "sharpe": -0.65,
         "max_drawdown": -97.27,
         "trend": "IMPROVING"
       },
@@ -99,7 +99,7 @@
         {
           "flag": "FILTERS_ADDING_VALUE",
           "severity": "INFO",
-          "detail": "Bot P&L $0.0 > Shadow P&L $-64736.0 over 7 days"
+          "detail": "Bot P&L $0.0 > Shadow P&L $-32368.0 over 7 days"
         }
       ]
     },
@@ -136,7 +136,7 @@
       },
       "90d": {
         "window_days": 90,
-        "entries_found": 1,
+        "entries_found": 0,
         "total_trades": 0,
         "total_winners": 0,
         "total_losers": 0,
