@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T06:01:44.278232-05:00",
+  "generated_at": "2026-12-12T06:20:20.653423-05:00",
   "bots": {
     "15M_OPT": {
       "7d": {
@@ -52,7 +52,7 @@
     "15M_STK": {
       "7d": {
         "window_days": 7,
-        "entries_found": 1,
+        "entries_found": 0,
         "total_trades": 0,
         "total_winners": 0,
         "total_losers": 0,
@@ -95,13 +95,7 @@
         "max_drawdown": -192.92,
         "trend": "DEGRADING"
       },
-      "flags": [
-        {
-          "flag": "FILTERS_ADDING_VALUE",
-          "severity": "INFO",
-          "detail": "Bot P&L $0.0 > Shadow P&L $-32368.0 over 7 days"
-        }
-      ]
+      "flags": []
     },
     "WK_OPT": {
       "7d": {
