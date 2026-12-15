@@ -1,0 +1,120 @@
+{
+  "date": "2026-12-15",
+  "generated_at": "2026-12-15T10:34:23.322459-05:00",
+  "account": {
+    "equity": "71758.78",
+    "cash": "66657.82",
+    "buying_power": "280913.96"
+  },
+  "summary": {
+    "total_realized_pnl": "0",
+    "total_unrealized_pnl": "7.824992",
+    "total_pnl": "7.824992",
+    "bots_active": [
+      "15M_STK"
+    ]
+  },
+  "bots": {
+    "15M_STK": {
+      "bot_tag": "15M_STK",
+      "date": "2026-12-15",
+      "realized_pnl": "0",
+      "unrealized_pnl": "7.824992",
+      "total_pnl": "7.824992",
+      "trades": [
+        {
+          "symbol": "GILD",
+          "side": "buy",
+          "is_spread": false,
+          "qty": "4",
+          "price": "156.98",
+          "filled_at": "2026-12-15T15:21:51.080838Z"
+        },
+        {
+          "symbol": "RCL",
+          "side": "buy",
+          "is_spread": false,
+          "qty": "2",
+          "price": "313.48",
+          "filled_at": "2026-12-15T15:11:44.264881Z"
+        },
+        {
+          "symbol": "CSCO",
+          "side": "buy",
+          "is_spread": false,
+          "qty": "17",
+          "price": "116.906471",
+          "filled_at": "2026-12-15T15:06:47.377626Z"
+        },
+        {
+          "symbol": "IBM",
+          "side": "buy",
+          "is_spread": false,
+          "qty": "7",
+          "price": "264.327143",
+          "filled_at": "2026-12-15T15:06:39.655158Z"
+        }
+      ],
+      "open_positions": [
+        {
+          "symbol": "CSCO",
+          "qty": "17",
+          "entry_price": "116.906471",
+          "current_price": "117.895",
+          "unrealized_pnl": "16.804993"
+        },
+        {
+          "symbol": "GILD",
+          "qty": "4",
+          "entry_price": "156.98",
+          "current_price": "156.925",
+          "unrealized_pnl": "-0.220"
+        },
+        {
+          "symbol": "IBM",
+          "qty": "7",
+          "entry_price": "264.327143",
+          "current_price": "263.43",
+          "unrealized_pnl": "-6.280001"
+        },
+        {
+          "symbol": "RCL",
+          "qty": "2",
+          "entry_price": "313.48",
+          "current_price": "312.24",
+          "unrealized_pnl": "-2.48"
+        }
+      ]
+    }
+  },
+  "reconciliation": {
+    "discrepancies_found": 11,
+    "fixes_applied": 11
+  },
+  "positions": [
+    {
+      "symbol": "CSCO",
+      "qty": "17",
+      "market_value": "2004.215",
+      "unrealized_pl": "16.804993"
+    },
+    {
+      "symbol": "GILD",
+      "qty": "4",
+      "market_value": "627.7",
+      "unrealized_pl": "-0.22"
+    },
+    {
+      "symbol": "IBM",
+      "qty": "7",
+      "market_value": "1844.01",
+      "unrealized_pl": "-6.280001"
+    },
+    {
+      "symbol": "RCL",
+      "qty": "2",
+      "market_value": "624.48",
+      "unrealized_pl": "-2.48"
+    }
+  ]
+}
