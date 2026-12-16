@@ -1,0 +1,34 @@
+{
+  "date": "2026-12-16",
+  "generated_at": "2026-12-16T04:34:40.682390-05:00",
+  "account": {
+    "equity": "71797.02",
+    "cash": "67899.68",
+    "buying_power": "282511.27"
+  },
+  "summary": {
+    "total_realized_pnl": "0",
+    "total_unrealized_pnl": "0",
+    "total_pnl": "0",
+    "bots_active": []
+  },
+  "bots": {},
+  "reconciliation": {
+    "discrepancies_found": 9,
+    "fixes_applied": 9
+  },
+  "positions": [
+    {
+      "symbol": "CSCO",
+      "qty": "17",
+      "market_value": "2031.84",
+      "unrealized_pl": "44.429993"
+    },
+    {
+      "symbol": "IBM",
+      "qty": "7",
+      "market_value": "1865.5",
+      "unrealized_pl": "15.209999"
+    }
+  ]
+}
