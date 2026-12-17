@@ -1,34 +1,180 @@
 {
   "date": "2026-12-16",
-  "generated_at": "2026-12-16T04:34:40.682390-05:00",
+  "generated_at": "2026-12-16T20:52:52.739152-05:00",
   "account": {
-    "equity": "71797.02",
-    "cash": "67899.68",
-    "buying_power": "282511.27"
+    "equity": "71853.8",
+    "cash": "68690.31",
+    "buying_power": "283619.01"
   },
   "summary": {
-    "total_realized_pnl": "0",
-    "total_unrealized_pnl": "0",
-    "total_pnl": "0",
-    "bots_active": []
+    "total_realized_pnl": "6.600010",
+    "total_unrealized_pnl": "17.200",
+    "total_pnl": "23.800010",
+    "bots_active": [
+      "15M_STK"
+    ]
   },
-  "bots": {},
+  "bots": {
+    "15M_STK": {
+      "bot_tag": "15M_STK",
+      "date": "2026-12-16",
+      "realized_pnl": "6.600010",
+      "unrealized_pnl": "17.200",
+      "total_pnl": "23.800010",
+      "trades": [
+        {
+          "symbol": "LMT",
+          "side": "buy",
+          "is_spread": false,
+          "qty": "1",
+          "price": "576.34",
+          "filled_at": "2026-12-16T15:36:59.122426Z"
+        },
+        {
+          "symbol": "AZN",
+          "side": "buy",
+          "is_spread": false,
+          "qty": "3",
+          "price": "174.373333",
+          "filled_at": "2026-12-16T15:26:57.360146Z"
+        },
+        {
+          "symbol": "STZ",
+          "side": "buy",
+          "is_spread": false,
+          "qty": "4",
+          "price": "138.02",
+          "filled_at": "2026-12-16T15:22:19.94062Z"
+        },
+        {
+          "symbol": "NOC",
+          "side": "buy",
+          "is_spread": false,
+          "qty": "1",
+          "price": "545.27",
+          "filled_at": "2026-12-16T15:22:12.739441Z"
+        },
+        {
+          "symbol": "ROP",
+          "side": "buy",
+          "is_spread": false,
+          "qty": "1",
+          "price": "440.77",
+          "filled_at": "2026-12-16T15:22:06.266264Z"
+        },
+        {
+          "symbol": "CMCSA",
+          "side": "buy",
+          "is_spread": false,
+          "qty": "26",
+          "price": "25.107692",
+          "filled_at": "2026-12-16T15:21:54.043912Z"
+        },
+        {
+          "symbol": "DIS",
+          "side": "buy",
+          "is_spread": false,
+          "qty": "5",
+          "price": "125.496",
+          "filled_at": "2026-12-16T15:07:05.83294Z"
+        },
+        {
+          "symbol": "ACN",
+          "side": "buy",
+          "is_spread": false,
+          "qty": "3",
+          "price": "215.39",
+          "filled_at": "2026-12-16T15:06:55.843769Z"
+        },
+        {
+          "symbol": "AZN",
+          "side": "sell",
+          "is_spread": false,
+          "qty": "3",
+          "price": "173.546667",
+          "filled_at": "2026-12-16T20:50:37.671119Z"
+        },
+        {
+          "symbol": "NOC",
+          "side": "sell",
+          "is_spread": false,
+          "qty": "1",
+          "price": "540.34",
+          "filled_at": "2026-12-16T20:20:55.393451Z"
+        },
+        {
+          "symbol": "LMT",
+          "side": "sell",
+          "is_spread": false,
+          "qty": "1",
+          "price": "571.47",
+          "filled_at": "2026-12-16T16:18:39.172729Z"
+        },
+        {
+          "symbol": "STZ",
+          "side": "sell",
+          "is_spread": false,
+          "qty": "4",
+          "price": "139.45",
+          "filled_at": "2026-12-16T16:19:09.414702Z"
+        },
+        {
+          "symbol": "ROP",
+          "side": "sell",
+          "is_spread": false,
+          "qty": "1",
+          "price": "445.29",
+          "filled_at": "2026-12-16T16:37:30.197589Z"
+        },
+        {
+          "symbol": "CMCSA",
+          "side": "sell",
+          "is_spread": false,
+          "qty": "26",
+          "price": "25.44",
+          "filled_at": "2026-12-16T18:38:54.314894Z"
+        }
+      ],
+      "open_positions": [
+        {
+          "symbol": "ACN",
+          "qty": "3",
+          "entry_price": "215.39",
+          "current_price": "220.7",
+          "unrealized_pnl": "15.93"
+        },
+        {
+          "symbol": "DIS",
+          "qty": "5",
+          "entry_price": "125.496",
+          "current_price": "125.75",
+          "unrealized_pnl": "1.270"
+        }
+      ]
+    }
+  },
   "reconciliation": {
-    "discrepancies_found": 9,
-    "fixes_applied": 9
+    "discrepancies_found": 10,
+    "fixes_applied": 10
   },
   "positions": [
     {
-      "symbol": "CSCO",
-      "qty": "17",
-      "market_value": "2031.84",
-      "unrealized_pl": "44.429993"
+      "symbol": "ACN",
+      "qty": "3",
+      "market_value": "662.1",
+      "unrealized_pl": "15.93"
+    },
+    {
+      "symbol": "DIS",
+      "qty": "5",
+      "market_value": "628.75",
+      "unrealized_pl": "1.27"
     },
     {
       "symbol": "IBM",
       "qty": "7",
-      "market_value": "1865.5",
-      "unrealized_pl": "15.209999"
+      "market_value": "1872.64",
+      "unrealized_pl": "22.349999"
     }
   ]
 }
