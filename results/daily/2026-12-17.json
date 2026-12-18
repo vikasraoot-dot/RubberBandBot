@@ -1,0 +1,73 @@
+{
+  "date": "2026-12-17",
+  "generated_at": "2026-12-17T19:53:55.923349-05:00",
+  "account": {
+    "equity": "71853.5",
+    "cash": "71220.79",
+    "buying_power": "286654.74"
+  },
+  "summary": {
+    "total_realized_pnl": "-16.02",
+    "total_unrealized_pnl": "0",
+    "total_pnl": "-16.02",
+    "bots_active": [
+      "15M_STK"
+    ]
+  },
+  "bots": {
+    "15M_STK": {
+      "bot_tag": "15M_STK",
+      "date": "2026-12-17",
+      "realized_pnl": "-16.02",
+      "unrealized_pnl": "0",
+      "total_pnl": "-16.02",
+      "trades": [
+        {
+          "symbol": "SPOT",
+          "side": "buy",
+          "is_spread": false,
+          "qty": "1",
+          "price": "593.48",
+          "filled_at": "2026-12-17T15:37:00.538328Z"
+        },
+        {
+          "symbol": "CMG",
+          "side": "buy",
+          "is_spread": false,
+          "qty": "19",
+          "price": "34.6",
+          "filled_at": "2026-12-17T15:07:04.067073Z"
+        },
+        {
+          "symbol": "SPOT",
+          "side": "sell",
+          "is_spread": false,
+          "qty": "1",
+          "price": "585.06",
+          "filled_at": "2026-12-17T17:17:12.99924Z"
+        },
+        {
+          "symbol": "CMG",
+          "side": "sell",
+          "is_spread": false,
+          "qty": "19",
+          "price": "34.2",
+          "filled_at": "2026-12-17T15:15:23.337279Z"
+        }
+      ],
+      "open_positions": []
+    }
+  },
+  "reconciliation": {
+    "discrepancies_found": 8,
+    "fixes_applied": 8
+  },
+  "positions": [
+    {
+      "symbol": "DIS",
+      "qty": "5",
+      "market_value": "632.7065",
+      "unrealized_pl": "5.2265"
+    }
+  ]
+}
