@@ -5,19 +5,19 @@
     "tp_r_multiple_adjustment": 0.5,
     "breakeven_trigger_r_adjustment": 0.5
   },
-  "reason": "SPY $727.39 > SMA-20 $718.09, ADX 95.3 > 25, +DI 695.1 > -DI 25.9",
+  "reason": "SPY $731.48 > SMA-20 $720.17, ADX 96.1 > 25, +DI 885.1 > -DI 26.1",
   "diagnostics": {
-    "spy_close": 727.39,
-    "sma_20": 718.09,
-    "adx": 95.3,
-    "pdi": 695.1,
-    "mdi": 25.9,
-    "atr_5": 15.09,
-    "atr_20": 14.64,
-    "atr_ratio": 1.031,
+    "spy_close": 731.48,
+    "sma_20": 720.17,
+    "adx": 96.1,
+    "pdi": 885.1,
+    "mdi": 26.1,
+    "atr_5": 13.44,
+    "atr_20": 13.37,
+    "atr_ratio": 1.005,
     "reversal_count_20": 7
   },
-  "updated_at": "2026-12-19T00:49:03.553443+00:00",
+  "updated_at": "2026-12-22T02:48:27.606250+00:00",
   "breadth": {
     "pct_above_sma100": 50.0,
     "above_count": 0,
@@ -25,6 +25,6 @@
     "total_universe": 202,
     "failed_count": 202,
     "regime": "CAUTIOUS",
-    "updated_at": "2026-12-19T00:49:18.219655+00:00"
+    "updated_at": "2026-12-22T02:48:42.695005+00:00"
   }
 }
