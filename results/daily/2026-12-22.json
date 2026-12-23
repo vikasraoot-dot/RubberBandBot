@@ -1,0 +1,57 @@
+{
+  "date": "2026-12-22",
+  "generated_at": "2026-12-22T20:33:29.846637-05:00",
+  "account": {
+    "equity": "71882.01",
+    "cash": "69839.46",
+    "buying_power": "285076.98"
+  },
+  "summary": {
+    "total_realized_pnl": "0",
+    "total_unrealized_pnl": "14.94",
+    "total_pnl": "14.94",
+    "bots_active": [
+      "15M_STK"
+    ]
+  },
+  "bots": {
+    "15M_STK": {
+      "bot_tag": "15M_STK",
+      "date": "2026-12-22",
+      "realized_pnl": "0",
+      "unrealized_pnl": "14.94",
+      "total_pnl": "14.94",
+      "trades": [
+        {
+          "symbol": "ANET",
+          "side": "buy",
+          "is_spread": false,
+          "qty": "9",
+          "price": "225.29",
+          "filled_at": "2026-12-22T15:21:57.248115Z"
+        }
+      ],
+      "open_positions": [
+        {
+          "symbol": "ANET",
+          "qty": "9",
+          "entry_price": "225.29",
+          "current_price": "226.95",
+          "unrealized_pnl": "14.94"
+        }
+      ]
+    }
+  },
+  "reconciliation": {
+    "discrepancies_found": 8,
+    "fixes_applied": 8
+  },
+  "positions": [
+    {
+      "symbol": "ANET",
+      "qty": "9",
+      "market_value": "2042.55",
+      "unrealized_pl": "14.94"
+    }
+  ]
+}
