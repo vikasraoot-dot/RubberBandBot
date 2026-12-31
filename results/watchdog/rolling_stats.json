@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T21:03:43.607804-05:00",
+  "generated_at": "2026-12-30T20:50:31.597555-05:00",
   "bots": {
     "15M_OPT": {
       "7d": {
@@ -67,33 +67,33 @@
       },
       "30d": {
         "window_days": 30,
-        "entries_found": 6,
+        "entries_found": 7,
         "total_trades": 8,
         "total_winners": 3,
         "total_losers": 5,
         "win_rate": 37.5,
-        "avg_pnl_per_day": -1.57,
+        "avg_pnl_per_day": -1.35,
         "avg_win": 0.0,
         "avg_loss": 0.0,
         "total_pnl": -9.42,
-        "sharpe": -0.21,
+        "sharpe": -0.19,
         "max_drawdown": -16.02,
         "trend": "FLAT"
       },
       "90d": {
         "window_days": 90,
-        "entries_found": 31,
+        "entries_found": 32,
         "total_trades": 120,
         "total_winners": 46,
         "total_losers": 74,
         "win_rate": 38.33,
-        "avg_pnl_per_day": -1.97,
+        "avg_pnl_per_day": -1.91,
         "avg_win": 0.0,
         "avg_loss": 0.0,
         "total_pnl": -61.05,
-        "sharpe": -0.06,
+        "sharpe": -0.05,
         "max_drawdown": -202.34,
-        "trend": "FLAT"
+        "trend": "DEGRADING"
       },
       "flags": [
         {

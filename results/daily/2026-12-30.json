@@ -1,0 +1,57 @@
+{
+  "date": "2026-12-30",
+  "generated_at": "2026-12-30T20:50:10.769993-05:00",
+  "account": {
+    "equity": "71885.57",
+    "cash": "69995.26",
+    "buying_power": "285273.91"
+  },
+  "summary": {
+    "total_realized_pnl": "0",
+    "total_unrealized_pnl": "-2.0678",
+    "total_pnl": "-2.0678",
+    "bots_active": [
+      "15M_STK"
+    ]
+  },
+  "bots": {
+    "15M_STK": {
+      "bot_tag": "15M_STK",
+      "date": "2026-12-30",
+      "realized_pnl": "0",
+      "unrealized_pnl": "-2.0678",
+      "total_pnl": "-2.0678",
+      "trades": [
+        {
+          "symbol": "CEG",
+          "side": "buy",
+          "is_spread": false,
+          "qty": "7",
+          "price": "270.34",
+          "filled_at": "2026-12-30T16:21:38.483076788Z"
+        }
+      ],
+      "open_positions": [
+        {
+          "symbol": "CEG",
+          "qty": "7",
+          "entry_price": "270.34",
+          "current_price": "270.0446",
+          "unrealized_pnl": "-2.0678"
+        }
+      ]
+    }
+  },
+  "reconciliation": {
+    "discrepancies_found": 8,
+    "fixes_applied": 8
+  },
+  "positions": [
+    {
+      "symbol": "CEG",
+      "qty": "7",
+      "market_value": "1890.3122",
+      "unrealized_pl": "-2.0678"
+    }
+  ]
+}
