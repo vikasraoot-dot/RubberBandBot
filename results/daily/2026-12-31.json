@@ -1,0 +1,89 @@
+{
+  "date": "2026-12-31",
+  "generated_at": "2026-12-31T20:59:48.163199-05:00",
+  "account": {
+    "equity": "71860.39",
+    "cash": "70003.99",
+    "buying_power": "285213.88"
+  },
+  "summary": {
+    "total_realized_pnl": "8.740002",
+    "total_unrealized_pnl": "0",
+    "total_pnl": "8.740002",
+    "bots_active": [
+      "15M_STK"
+    ]
+  },
+  "bots": {
+    "15M_STK": {
+      "bot_tag": "15M_STK",
+      "date": "2026-12-31",
+      "realized_pnl": "8.740002",
+      "unrealized_pnl": "0",
+      "total_pnl": "8.740002",
+      "trades": [
+        {
+          "symbol": "SHOP",
+          "side": "buy",
+          "is_spread": false,
+          "qty": "11",
+          "price": "170.89",
+          "filled_at": "2026-12-31T15:41:44.922013Z"
+        },
+        {
+          "symbol": "TSCO",
+          "side": "buy",
+          "is_spread": false,
+          "qty": "18",
+          "price": "35.44",
+          "filled_at": "2026-12-31T15:26:49.337996Z"
+        },
+        {
+          "symbol": "RKT",
+          "side": "buy",
+          "is_spread": false,
+          "qty": "46",
+          "price": "14.22",
+          "filled_at": "2026-12-31T15:06:43.637674Z"
+        },
+        {
+          "symbol": "TSCO",
+          "side": "sell",
+          "is_spread": false,
+          "qty": "18",
+          "price": "35.168889",
+          "filled_at": "2026-12-31T15:45:26.272972Z"
+        },
+        {
+          "symbol": "RKT",
+          "side": "sell",
+          "is_spread": false,
+          "qty": "46",
+          "price": "14.1",
+          "filled_at": "2026-12-31T15:42:53.409827Z"
+        },
+        {
+          "symbol": "SHOP",
+          "side": "sell",
+          "is_spread": false,
+          "qty": "11",
+          "price": "172.63",
+          "filled_at": "2026-12-31T20:12:08.191397Z"
+        }
+      ],
+      "open_positions": []
+    }
+  },
+  "reconciliation": {
+    "discrepancies_found": 8,
+    "fixes_applied": 8
+  },
+  "positions": [
+    {
+      "symbol": "CEG",
+      "qty": "7",
+      "market_value": "1856.4",
+      "unrealized_pl": "-35.98"
+    }
+  ]
+}

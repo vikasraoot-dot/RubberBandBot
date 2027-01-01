@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T20:50:31.597555-05:00",
+  "generated_at": "2026-12-31T21:00:08.411880-05:00",
   "bots": {
     "15M_OPT": {
       "7d": {
@@ -52,54 +52,59 @@
     "15M_STK": {
       "7d": {
         "window_days": 7,
-        "entries_found": 1,
-        "total_trades": 0,
-        "total_winners": 0,
-        "total_losers": 0,
-        "win_rate": 0.0,
-        "avg_pnl_per_day": 0.0,
+        "entries_found": 2,
+        "total_trades": 3,
+        "total_winners": 1,
+        "total_losers": 2,
+        "win_rate": 33.33,
+        "avg_pnl_per_day": 4.37,
         "avg_win": 0.0,
         "avg_loss": 0.0,
-        "total_pnl": 0.0,
-        "sharpe": 0.0,
+        "total_pnl": 8.74,
+        "sharpe": 0.71,
         "max_drawdown": 0.0,
         "trend": "FLAT"
       },
       "30d": {
         "window_days": 30,
-        "entries_found": 7,
-        "total_trades": 8,
-        "total_winners": 3,
-        "total_losers": 5,
-        "win_rate": 37.5,
-        "avg_pnl_per_day": -1.35,
+        "entries_found": 8,
+        "total_trades": 11,
+        "total_winners": 4,
+        "total_losers": 7,
+        "win_rate": 36.36,
+        "avg_pnl_per_day": -0.09,
         "avg_win": 0.0,
         "avg_loss": 0.0,
-        "total_pnl": -9.42,
-        "sharpe": -0.19,
+        "total_pnl": -0.68,
+        "sharpe": -0.01,
         "max_drawdown": -16.02,
         "trend": "FLAT"
       },
       "90d": {
         "window_days": 90,
-        "entries_found": 32,
-        "total_trades": 120,
-        "total_winners": 46,
-        "total_losers": 74,
-        "win_rate": 38.33,
-        "avg_pnl_per_day": -1.91,
+        "entries_found": 33,
+        "total_trades": 123,
+        "total_winners": 47,
+        "total_losers": 76,
+        "win_rate": 38.21,
+        "avg_pnl_per_day": -1.59,
         "avg_win": 0.0,
         "avg_loss": 0.0,
-        "total_pnl": -61.05,
+        "total_pnl": -52.31,
         "sharpe": -0.05,
         "max_drawdown": -202.34,
         "trend": "DEGRADING"
       },
       "flags": [
         {
+          "flag": "DEGRADED",
+          "severity": "WARNING",
+          "detail": "7-day win rate 33.33% < 35.0% threshold"
+        },
+        {
           "flag": "FILTERS_ADDING_VALUE",
           "severity": "INFO",
-          "detail": "Bot P&L $0.0 > Shadow P&L $-32368.0 over 7 days"
+          "detail": "Bot P&L $8.74 > Shadow P&L $-64736.0 over 7 days"
         }
       ]
     },
