@@ -1,0 +1,28 @@
+{
+  "date": "2027-01-01",
+  "generated_at": "2027-01-01T21:07:20.072666-05:00",
+  "account": {
+    "equity": "71874.31",
+    "cash": "70003.91",
+    "buying_power": "285252.76"
+  },
+  "summary": {
+    "total_realized_pnl": "0",
+    "total_unrealized_pnl": "0",
+    "total_pnl": "0",
+    "bots_active": []
+  },
+  "bots": {},
+  "reconciliation": {
+    "discrepancies_found": 8,
+    "fixes_applied": 8
+  },
+  "positions": [
+    {
+      "symbol": "CEG",
+      "qty": "7",
+      "market_value": "1870.4",
+      "unrealized_pl": "-21.98"
+    }
+  ]
+}
